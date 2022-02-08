@@ -1,4 +1,4 @@
-# A brief guide to map porting <!-- omit in toc -->
+# A brief guide to porting MW2 maps to MW3 <!-- omit in toc -->
 > Written By: Mane#8288
 
 ## About this guide
