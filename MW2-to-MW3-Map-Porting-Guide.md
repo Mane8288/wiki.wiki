@@ -4,7 +4,7 @@
 ## About this guide
 This document aims to teach you, in the easiest and shortest way possible, about map porting. This guide will not include specific problems involved in map porting. This guide is nothing more than a compilation of experience gained through failure and experimentation, nothing taught here should be taken as objective or professional; you are free to use and mold what you learn here in your own way.
 
-Special thanks to: Bubbles, Kingus, SpunKy, Brent, MrArevio, DoktorSAS, mikz and most specially, to the man who made all this possible, RektInator.
+Special thanks to: Bubbles, Chase, mikz, JTAG, FragsAreUs and most specially, to the man who made all this possible, RektInator.
 
 IMPORTANT NOTE: If you're going to try CoD4 porting, take into count that as of the release of this guide, GFX exporting from that game is broken when using the public version of ZoneTool.
 
