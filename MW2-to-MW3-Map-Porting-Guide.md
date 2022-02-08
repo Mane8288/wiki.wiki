@@ -246,6 +246,6 @@ Fix: Sometimes GSCs are the cause of this sudden crash. Open your `mp_yourmap_pr
 
 ## Conclusion
 
-This is all for this guide.
-This doc may get updated from time to time.
-If you have any questions, feel free to join our [Discord server](https://discord.gg/B6XStDDmBY).
+This is all for this guide.  
+This doc may get updated from time to time.  
+If you have any questions, feel free to join our [Discord server](https://discord.gg/B6XStDDmBY).  
