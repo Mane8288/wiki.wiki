@@ -25,6 +25,7 @@ If I made any mistakes during this guide, you have any questions or need help, d
 - [Adding loaded_sound](#adding-loaded_sound)
 - [Getting a loadscreen](#getting-a-loadscreen)
 - [Common Problems](#common-problems)
+- [Conclusion](#conclusion)
 
 ## Requirements
 
